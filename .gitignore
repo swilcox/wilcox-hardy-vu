@@ -1,0 +1,14 @@
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# App bundle assembled by build.sh
+build/
+
+# Xcode (if the package is ever opened in Xcode)
+xcuserdata/
+DerivedData/
+*.xcodeproj
+
+# macOS
+.DS_Store
